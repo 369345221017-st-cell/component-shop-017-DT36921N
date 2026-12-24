@@ -6,6 +6,8 @@
       สินค้าทำมือจากวิสาหกิจชุมชนผู้สูงวัยในจังหวัดสุพรรณบุรี ทุกการสั่งซื้อช่วยสร้างรายได้ให้ผู้สูงอายุในชุมชน
     </p>
     <router-link class="btn btn-big" to="/products">ดูสินค้าทั้งหมด →</router-link>
+     <router-link class="btn btn-big" to="/about">รู้จักร้านของเรา →</router-link>
+    
   </section>
 
   <section class="info" aria-labelledby="how-title">
